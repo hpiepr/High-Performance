@@ -194,14 +194,14 @@ html[data-mode="nuit"] {
   --fond: #a00018;      /* arrière-plan : carmin */
   --clair: #ffffff;     /* texte clair : blanc */
   --sombre: #0f172a;    /* texte sombre : navy */
-  --encadre: #334155;   /* encadrés, bouton secondaire : ardoise */
+  --encadre: #0f172a;   /* bouton secondaire, contours : navy */
   --titre-c: #ffffff; --menu: #0f172a;
 }
 html[data-mode="jour"] {
   --fond: #ffffff;      /* arrière-plan : blanc */
   --clair: #334155;     /* texte clair : ardoise */
   --sombre: #a00018;    /* texte sombre : carmin */
-  --encadre: #0f172a;   /* encadrés, bouton secondaire : navy */
+  --encadre: #0f172a;   /* bouton secondaire, contours : navy */
   --titre-c: #a00018; --menu: #a00018;
 }
 html[data-mode] { background: var(--fond); }
