@@ -16,7 +16,7 @@
     attente = false;
     const y = Math.max(0, Math.min(scrollY, hero.offsetHeight + 200));
     devant.style.opacity = Math.max(0, 1 - y / 140);
-    hero.style.setProperty('--suivi', calme.matches ? '0px' : (innerWidth > 1180 ? Math.min(y * 0.25, 70) : Math.min(y * 0.16, 40)).toFixed(1) + 'px');
+    hero.style.setProperty('--suivi', calme.matches ? '0px' : (innerWidth > 1180 ? y * 0.3 : Math.min(y * 0.16, 44)).toFixed(1) + 'px');
   }
   addEventListener('scroll', () => { if (!attente) { attente = true; requestAnimationFrame(placer); } }, { passive: true });
   addEventListener('resize', placer);
