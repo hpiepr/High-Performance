@@ -227,7 +227,10 @@ html[data-mode] .btn-ghost:hover { background: #fff; color: #0f172a; }
 html[data-mode] :is(.card, .palmares-item, .testimonials-empty, .testimonial-card, .stats-bar, .video-wrapper, .questionnaire-box, .pied) { background: var(--degrade); border: 0; color: #fff; }
 html[data-mode] :is(.card h3, .palmares-item .title, .t-name) { color: #fff; }
 html[data-mode] .card-icon { background: #fff; color: #0f172a; }
-html[data-mode] .medal-silver { background: transparent; border-color: currentColor; color: inherit; }
+/* Palmarès : volt réservé au titre de champion de France 2026 */
+html[data-mode] .medal:not(.medal-gold) { background: #fff; color: #0f172a; }
+html[data-mode] .palmares .section-title em { background: none; }
+html[data-mode] .medal.medal-silver { background: transparent; border-color: currentColor; color: inherit; }
 html[data-mode] .questionnaire-box :is(h2, .kicker) { color: #fff; }
 html[data-mode] :is(.calendly-embed, .gform-wrap) { background: #fff; border-color: var(--encadre); }
 html[data-mode] .badge { background: #fff; color: var(--sombre); }
