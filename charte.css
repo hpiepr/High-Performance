@@ -259,3 +259,9 @@ html[data-mode="jour"] .mode .soleil, html[data-mode="nuit"] .mode .lune { displ
   .mode { position: fixed; z-index: 120; right: 16px; bottom: 16px; width: 52px; height: 52px; border: 2px solid #fff; box-shadow: 0 4px 16px rgba(0,0,0,.35); }
   footer { padding-bottom: 90px; }
 }
+
+/* Grands titres en deux styles : un mot plein, un mot en contour (rouge le jour, blanc la nuit) */
+@supports (-webkit-text-stroke: 1px black) {
+  h1 em, h2 em { -webkit-text-fill-color: transparent; -webkit-text-stroke: max(1.3px, 0.022em) currentColor; letter-spacing: 0.015em; }
+  h2 em { -webkit-text-stroke-width: max(1.4px, 0.028em); letter-spacing: 0.03em; }
+}
