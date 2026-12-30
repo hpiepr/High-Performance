@@ -13,6 +13,7 @@
   --navy: #0f172a;
   --blanc: #ffffff;
   --volt: #ccff02;
+  --degrade: linear-gradient(135deg, #0f172a 0%, #334155 52%, #64748b 100%);
   --radius: 18px;
   --titre: "Anton", Impact, sans-serif;
   --texte: "Archivo", Arial, sans-serif;
@@ -223,7 +224,7 @@ html[data-mode] .stat-num { display: inline-block; background: var(--volt); colo
 html[data-mode] .btn-ghost { background: var(--encadre); border-color: var(--encadre); color: #fff; }
 html[data-mode] .btn-ghost:hover { background: #fff; color: #0f172a; }
 /* Tous les cadres : dégradé navy de la charte (page 8), texte blanc */
-html[data-mode] :is(.card, .palmares-item, .testimonials-empty, .testimonial-card, .stats-bar, .video-wrapper, .questionnaire-box, .pied) { background: linear-gradient(135deg, #0f172a 0%, #334155 52%, #64748b 100%); border: 0; color: #fff; }
+html[data-mode] :is(.card, .palmares-item, .testimonials-empty, .testimonial-card, .stats-bar, .video-wrapper, .questionnaire-box, .pied) { background: var(--degrade); border: 0; color: #fff; }
 html[data-mode] :is(.card h3, .palmares-item .title, .t-name) { color: #fff; }
 html[data-mode] .card-icon { background: #fff; color: #0f172a; }
 html[data-mode] .medal-silver { background: transparent; border-color: currentColor; color: inherit; }
