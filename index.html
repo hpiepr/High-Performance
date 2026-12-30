@@ -11,6 +11,7 @@
   <script src="mode.js"></script>
 </head>
 <body>
+  <script src="fond.js"></script>
 
   <!-- ============ NAVIGATION ============ -->
   <nav>
@@ -32,7 +33,6 @@
 
   <!-- ============ HERO ============ -->
   <header class="hero" id="accueil">
-    <div class="hero-bg"><svg id="flowSvg" viewBox="0 0 1000 800" preserveAspectRatio="xMidYMid slice"></svg></div>
 
     <div class="container hero-grid">
       <div class="hero-titre">
@@ -60,8 +60,8 @@
   </header>
 
   <!-- ============ STATS ============ -->
-  <div class="stats-bar">
-    <div class="container stats-grid">
+  <div class="container">
+    <div class="stats-bar stats-grid">
       <div><div class="stat-num">3</div><div class="stat-label">Diplômes universitaires spécialisés</div></div>
       <div><div class="stat-num"><em>N°1</em></div><div class="stat-label">Champion de France de callisthénie 2026</div></div>
       <div><div class="stat-num">4</div><div class="stat-label">Titres nationaux majeurs</div></div>
@@ -262,8 +262,8 @@
   </section>
 
   <!-- ============ FOOTER ============ -->
-  <footer>
-    <div class="container footer-inner">
+  <footer class="container">
+    <div class="pied footer-inner">
       <div class="footer-logo"><img src="photos/logo-principal.png" width="1400" height="191" alt="High Performance, préparateur physique" /></div>
       <div>© 2026 Hipolyte Perrin — Préparateur Physique</div>
       <div class="socials">
@@ -285,32 +285,6 @@
   </footer>
 
   <script>
-    /* ===== Fond animé : "background paths" (lignes fluides) ===== */
-    (function () {
-      const svg = document.getElementById('flowSvg');
-      if (!svg) return;
-      const NS = 'http://www.w3.org/2000/svg';
-      const count = 18;
-      for (let i = 0; i < count; i++) {
-        const amp = 40 + i * 9;
-        const offset = -40 + i * 48;
-        const d = `M-120,${140 + offset} Q250,${140 + offset - amp} 500,${140 + offset} T1120,${140 + offset}`;
-        const p = document.createElementNS(NS, 'path');
-        p.setAttribute('d', d);
-        p.setAttribute('fill', 'none');
-        p.setAttribute('stroke', 'currentColor');
-        p.setAttribute('stroke-width', (0.8 + i * 0.12).toFixed(2));
-        p.setAttribute('stroke-linecap', 'round');
-        p.setAttribute('pathLength', '1');
-        p.style.strokeDasharray = '1';
-        p.style.strokeDashoffset = '1';
-        p.style.opacity = '0';
-        p.style.setProperty('--op', (0.06 + i * 0.02).toFixed(2));
-        p.style.animation = `flowDraw ${11 + (i % 5) * 2}s ease-in-out ${i * 0.6}s infinite`;
-        svg.appendChild(p);
-      }
-    })();
-
     /* ===== Reveal au scroll ===== */
     (function () {
       const obs = new IntersectionObserver((entries) => {
