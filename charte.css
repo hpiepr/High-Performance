@@ -229,7 +229,8 @@ html[data-mode] :is(.card h3, .palmares-item .title, .t-name) { color: var(--car
 html[data-mode] .card-icon { background: var(--pastille); color: var(--pastille-icone); }
 html[data-mode] .medal-silver { background: transparent; border-color: currentColor; color: inherit; }
 html[data-mode] .stats-bar { background: var(--carte); border-color: var(--encadre); color: var(--carte-texte); }
-html[data-mode] :is(.video-wrapper, .questionnaire-box) { background: var(--encadre); color: #fff; }
+/* Dégradé navy de la charte (page 8), réservé aux deux grands blocs */
+html[data-mode] :is(.video-wrapper, .questionnaire-box) { background: linear-gradient(135deg, #0f172a 0%, #334155 52%, #64748b 100%); color: #fff; }
 html[data-mode] .questionnaire-box :is(h2, .kicker) { color: #fff; }
 html[data-mode] :is(.calendly-embed, .gform-wrap) { background: #fff; border-color: var(--encadre); }
 html[data-mode] .badge { background: #fff; color: var(--sombre); }
