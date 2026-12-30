@@ -4,7 +4,7 @@
   const hero = document.querySelector('.hero'), devant = document.querySelector('.bandeau.devant');
   if (!hero || !devant) return;
   const piste = devant.querySelector('.bandeau-piste'), mots = piste.innerHTML;
-  piste.innerHTML = mots.repeat(6);
+  piste.innerHTML = mots.repeat(12);
   const derriere = devant.cloneNode(true);
   derriere.className = 'bandeau derriere';
   derriere.removeAttribute('aria-label');
