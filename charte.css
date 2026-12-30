@@ -280,7 +280,7 @@ html[data-mode] footer { background: none; border: 0; padding-top: 0; padding-bo
 }
 
 .stats-bar { position: relative; z-index: 1; }
-@media (max-width: 1000px) {
+@media (max-width: 1180px) {
   .hero { --photo: min(100vw, 540px); padding-top: 24px; }
   .hero-scene { margin-top: -10px; }
   .hero-grid { display: flex; flex-direction: column; }
