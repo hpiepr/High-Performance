@@ -194,16 +194,14 @@ html[data-mode="nuit"] {
   --clair: #ffffff;     /* texte clair : blanc */
   --sombre: #0f172a;    /* texte sombre : navy */
   --encadre: #334155;   /* encadrés, bouton secondaire : ardoise */
-  --titre-c: #ffffff; --menu: #0f172a; --carte: #334155; --carte-titre: #ffffff; --carte-texte: #ffffff;
-  --pastille: #ffffff; --pastille-icone: #0f172a; --pied: #334155;
+  --titre-c: #ffffff; --menu: #0f172a;
 }
 html[data-mode="jour"] {
   --fond: #ffffff;      /* arrière-plan : blanc */
   --clair: #334155;     /* texte clair : ardoise */
   --sombre: #a00018;    /* texte sombre : carmin */
   --encadre: #0f172a;   /* encadrés, bouton secondaire : navy */
-  --titre-c: #a00018; --menu: #a00018; --carte: #ffffff; --carte-titre: #a00018; --carte-texte: #334155;
-  --pastille: #0f172a; --pastille-icone: #ffffff; --pied: #ffffff;
+  --titre-c: #a00018; --menu: #a00018;
 }
 html[data-mode] { background: var(--fond); }
 html[data-mode] body { background: none; color: var(--clair); }
@@ -224,21 +222,17 @@ html[data-mode] .stat-num { display: inline-block; background: var(--volt); colo
 /* Bouton secondaire et encadrés */
 html[data-mode] .btn-ghost { background: var(--encadre); border-color: var(--encadre); color: #fff; }
 html[data-mode] .btn-ghost:hover { background: #fff; color: #0f172a; }
-html[data-mode] :is(.card, .palmares-item, .testimonials-empty, .testimonial-card) { background: var(--carte); border-color: var(--encadre); color: var(--carte-texte); }
-html[data-mode] :is(.card h3, .palmares-item .title, .t-name) { color: var(--carte-titre); }
-html[data-mode] .card-icon { background: var(--pastille); color: var(--pastille-icone); }
+/* Tous les cadres : dégradé navy de la charte (page 8), texte blanc */
+html[data-mode] :is(.card, .palmares-item, .testimonials-empty, .testimonial-card, .stats-bar, .video-wrapper, .questionnaire-box, .pied) { background: linear-gradient(135deg, #0f172a 0%, #334155 52%, #64748b 100%); border: 0; color: #fff; }
+html[data-mode] :is(.card h3, .palmares-item .title, .t-name) { color: #fff; }
+html[data-mode] .card-icon { background: #fff; color: #0f172a; }
 html[data-mode] .medal-silver { background: transparent; border-color: currentColor; color: inherit; }
-html[data-mode] .stats-bar { background: var(--carte); border-color: var(--encadre); color: var(--carte-texte); }
-/* Dégradé navy de la charte (page 8), réservé aux deux grands blocs */
-html[data-mode] :is(.video-wrapper, .questionnaire-box) { background: linear-gradient(135deg, #0f172a 0%, #334155 52%, #64748b 100%); color: #fff; }
 html[data-mode] .questionnaire-box :is(h2, .kicker) { color: #fff; }
 html[data-mode] :is(.calendly-embed, .gform-wrap) { background: #fff; border-color: var(--encadre); }
 html[data-mode] .badge { background: #fff; color: var(--sombre); }
 html[data-mode="jour"] .badge small { color: var(--clair); }
-html[data-mode] footer { background: var(--pied); border-color: var(--encadre); }
-html[data-mode="nuit"] .footer-logo { background: #fff; padding: 16px 20px; border-radius: 12px; }
-html[data-mode="nuit"] .socials a { border-color: #fff; color: #fff; }
-html[data-mode="jour"] .socials a { border-color: var(--encadre); color: var(--encadre); }
+.footer-logo { background: #fff; padding: 16px 20px; border-radius: 12px; }
+html[data-mode] .socials a { border-color: #fff; color: #fff; }
 html[data-mode] .socials a:hover { background: var(--volt); color: #0f172a; border-color: var(--volt); }
 
 /* Bouton jour / nuit : dans le menu sur ordinateur, en bas à droite sur petit écran */
@@ -261,9 +255,9 @@ html[data-mode="jour"] .mode .soleil, html[data-mode="nuit"] .mode .lune { displ
 /* ===== Un seul fond, des composants posés dessus ===== */
 html[data-mode] nav { width: min(1180px, 100% - 32px); margin: 14px auto 0; top: 14px; border: 1.5px solid var(--encadre); border-radius: var(--radius); }
 .nav-inner, .page-q .nav-inner { max-width: none; min-height: 76px; padding: 0 22px; }
-html[data-mode] .stats-bar { border: 1.5px solid var(--encadre); border-radius: var(--radius); padding: 34px 24px; }
+html[data-mode] .stats-bar { border-radius: var(--radius); padding: 34px 24px; }
 html[data-mode] footer { background: none; border: 0; padding-top: 0; padding-bottom: 28px; }
-.pied { background: var(--pied); border: 1.5px solid var(--encadre); border-radius: var(--radius); padding: 28px; }
+.pied { border-radius: var(--radius); padding: 28px; }
 .page-q .pied { text-align: center; }
 @media (max-width: 1180px) {
   .nav-links { top: calc(100% + 8px); border: 1.5px solid var(--encadre); border-radius: var(--radius); }
