@@ -19,13 +19,10 @@
   --radius: 18px;
   --titre: "Montserrat", Arial, sans-serif;
   --texte: "Barlow", Arial, sans-serif;
-  --barre: 24px;
 }
 * { margin: 0; padding: 0; box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 90px; background: var(--carmin); }
-body { font-family: var(--texte); font-size: 1.125rem; line-height: 1.6; color: var(--blanc); background: var(--carmin); padding-left: var(--barre); overflow-x: hidden; }
-/* Barre latérale navy en dégradé, toujours visible */
-body::before { content: ""; position: fixed; z-index: 150; left: 0; top: 0; bottom: 0; width: var(--barre); background: linear-gradient(180deg, #0f172a 0%, #334155 52%, #64748b 100%); }
+body { font-family: var(--texte); font-size: 1.125rem; line-height: 1.6; color: var(--blanc); background: var(--carmin); overflow-x: hidden; }
 h1, h2, h3, .title, .stat-num, .t-name, .badge b, figcaption { font-family: var(--titre); font-weight: 800; letter-spacing: -0.02em; line-height: 1.15; }
 h1, h2, h3 { text-wrap: balance; }
 em { font-style: normal; }
@@ -171,7 +168,6 @@ footer { background: var(--navy); padding: 40px 0; font-size: 1rem; }
   .nav-links.open { display: flex; }
 }
 @media (max-width: 900px) {
-  :root { --barre: 10px; }
   .hero { min-height: 0; padding: 44px 0 56px; }
   .hero-grid { grid-template-columns: 1fr; gap: 28px; }
   .hero-portrait { max-width: 420px; margin: 0 auto; width: 100%; }
@@ -182,7 +178,7 @@ footer { background: var(--navy); padding: 40px 0; font-size: 1rem; }
 @media (max-width: 640px) {
   .container { padding: 0 18px; }
   .nav-inner, .page-q .nav-inner { min-height: 74px; gap: 4px; padding: 0 0 0 12px; }
-  .logo img { width: min(320px, calc(100vw - 74px)); }
+  .logo img { width: min(320px, calc(100vw - 64px)); }
   .page-q .nav-inner { flex-direction: column; align-items: flex-start; justify-content: center; gap: 8px; padding: 12px; }
   .lead { font-size: 1.15rem; }
   .hero-actions .btn { width: 100%; }
@@ -192,7 +188,7 @@ footer { background: var(--navy); padding: 40px 0; font-size: 1rem; }
   .stat-label { font-size: 0.95rem; }
   .palmares-grid { grid-template-columns: 1fr; gap: 14px; }
   .questionnaire-box { padding: 44px 24px; }
-  .footer-logo img { width: min(320px, calc(100vw - 100px)); }
+  .footer-logo img { width: min(320px, calc(100vw - 90px)); }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
