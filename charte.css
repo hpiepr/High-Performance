@@ -284,7 +284,7 @@ html[data-mode] footer { background: none; border: 0; padding-top: 0; padding-bo
   .hero { --photo: min(100vw, 540px); padding-top: 24px; }
   .hero-scene { margin-top: -10px; }
   .hero-grid { display: flex; flex-direction: column; }
-  .hero-photo { order: -1; width: var(--photo); max-width: none; margin-bottom: calc(var(--photo) * -0.2); -webkit-mask-image: linear-gradient(#000 74%, transparent 88%); mask-image: linear-gradient(#000 74%, transparent 88%); }
+  .hero-photo { order: -1; align-self: center; width: var(--photo); max-width: none; margin-bottom: calc(var(--photo) * -0.2); -webkit-mask-image: linear-gradient(#000 74%, transparent 88%); mask-image: linear-gradient(#000 74%, transparent 88%); }
   .hero-gauche, .hero .lead { margin-top: 0; }
   .hero .lead { margin: 26px 0 56px; max-width: none; }
   .bandeau { left: -8vw; width: 116vw; top: calc(var(--photo) * 0.9); }
