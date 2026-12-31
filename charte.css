@@ -35,7 +35,7 @@ section { padding: 88px 0; position: relative; }
 .kicker { display: inline-block; font-weight: 700; font-size: 1.05rem; text-transform: uppercase; margin-bottom: 8px; }
 .section-title { line-height: 1.32; font-size: clamp(2.2rem, 5vw, 4rem); margin-bottom: 40px; }
 /* Texte courant justifié */
-.lead, .card p, .booking-intro, .questionnaire-box p, .hero-q p { text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+.lead, .phrase, .testimonials-empty, .card p, .booking-intro, .questionnaire-box p, .hero-q p { text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
 
 /* Navigation */
 nav { position: sticky; top: 0; z-index: 100; background: var(--blanc); border-bottom: 2px solid var(--carmin); }
@@ -140,7 +140,7 @@ nav { position: sticky; top: 0; z-index: 100; background: var(--blanc); border-b
 .testimonial-video-wrap video { width: 100%; height: 100%; object-fit: cover; display: block; }
 .testimonial-caption { padding: 14px 18px 18px; }
 .t-name { display: block; font-size: 1.05rem; }
-.testimonials-empty { text-align: center; padding: 40px 24px; border: 1.5px solid var(--carmin); border-radius: var(--radius); }
+.testimonials-empty { text-align: justify; text-align-last: center; padding: 40px 24px; border: 1.5px solid var(--carmin); border-radius: var(--radius); }
 .testimonials-more { display: flex; justify-content: center; margin-top: 36px; }
 
 /* Pied de page */
